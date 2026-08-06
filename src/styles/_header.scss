@@ -32,6 +32,12 @@
   display: block;
   width: clamp(120px, 12vw, 192px);
   height: auto;
+  transition: transform 0.3s ease;
+}
+
+.site-header__logo:hover .site-header__logo-image,
+.site-header__logo:focus-within .site-header__logo-image {
+  transform: scale(1.08);
 }
 
 .site-header__action-icon {
