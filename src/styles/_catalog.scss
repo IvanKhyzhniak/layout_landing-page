@@ -90,7 +90,9 @@
 .product-card .button {
   align-self: center;
   position: relative;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
 @media (hover: hover) {
@@ -155,7 +157,9 @@
     width: clamp(280px, 45vw, 560px);
     max-width: 100%;
     position: relative;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    transition:
+      transform 0.2s ease,
+      box-shadow 0.2s ease;
   }
 }
 
