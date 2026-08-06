@@ -54,6 +54,15 @@ tabs.forEach((tab) => {
   });
 });
 
+const contactForm = document.querySelector('.contact-form');
+
 forms.forEach((form) => {
   form.addEventListener('submit', (event) => event.preventDefault());
 });
+
+if (contactForm) {
+  contactForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    contactForm.reset();
+  });
+}
